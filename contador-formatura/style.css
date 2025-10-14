@@ -64,6 +64,28 @@ body {
   margin-bottom: 40px; 
 }
 
+.galeria {
+  display: flex;
+  justify-content: center;
+  gap: 20px; /* espaço entre as imagens */
+  margin-top: 40px;
+  flex-wrap: wrap; /* quebra linha se a tela for menor */
+}
+
+.galeria img {
+  width: 200px; /* ajuste para manter proporção 3:4 */
+  height: 260px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.galeria img:hover {
+  transform: scale(1.05);
+}
+
+
 
 @keyframes aparecer {
   from {

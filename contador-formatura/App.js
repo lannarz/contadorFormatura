@@ -77,6 +77,14 @@ function App() {
           </p>
         </div>
       )}
+
+      <div className="galeria">
+        <img src="images/foto1.jpg" alt="Foto 1" />
+        <img src="images/foto2.jpg" alt="Foto 2" />
+        <img src="images/foto3.jpg" alt="Foto 3" />
+        <img src="images/foto4.jpg" alt="Foto 4" />
+      </div>
+
     </div>
   );
 }
