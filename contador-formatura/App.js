@@ -27,39 +27,54 @@ function App() {
       setTempoRestante({ dias, horas, minutos, segundos, acabou: false });
     };
 
-    atualizarTempo(); // executa imediatamente
-    const intervalo = setInterval(atualizarTempo, 1000); // atualiza a cada segundo
+    atualizarTempo(); 
+    const intervalo = setInterval(atualizarTempo, 1000); 
 
     return () => clearInterval(intervalo);
   }, []);
 
   return (
     <div className="container">
+          
       <h1>🎓 Contagem Regressiva para a Formatura 🎓</h1>
 
+      <p className="nome">
+        Lanna Rodrigues Rizzo - Curso Técnico em Informática 6B
+          </p>
+
       {!tempoRestante.acabou ? (
-        <div className="contador">
-          <div className="bloco">
-            <span className="numero">{tempoRestante.dias}</span>
-            <span className="rotulo">dias</span>
+        <>
+          <div className="contador">
+            <div className="bloco">
+              <span className="numero">{tempoRestante.dias}</span>
+              <span className="rotulo">dias</span>
+            </div>
+            <div className="bloco">
+              <span className="numero">{tempoRestante.horas}</span>
+              <span className="rotulo">horas</span>
+            </div>
+            <div className="bloco">
+              <span className="numero">{tempoRestante.minutos}</span>
+              <span className="rotulo">min</span>
+            </div>
+            <div className="bloco">
+              <span className="numero">{tempoRestante.segundos}</span>
+              <span className="rotulo">seg</span>
+            </div>
           </div>
-          <div className="bloco">
-            <span className="numero">{tempoRestante.horas}</span>
-            <span className="rotulo">horas</span>
-          </div>
-          <div className="bloco">
-            <span className="numero">{tempoRestante.minutos}</span>
-            <span className="rotulo">min</span>
-          </div>
-          <div className="bloco">
-            <span className="numero">{tempoRestante.segundos}</span>
-            <span className="rotulo">seg</span>
-          </div>
-        </div>
+
+          <p className="frase">
+            Depois da formatura, vou terminar minhas práticas da autoescola, viajar 
+             e aproveitar as férias antes de ingressar na faculdade.
+          </p>
+        </>
       ) : (
         <div className="mensagem-final">
-          <h2>🎉 Parabéns, chegou o grande dia da formatura! 🎉</h2>
-          <p>Adeus IF e viva a liberdade!</p>
+          <h2>🎉 Parabéns, chegou o grande dia da nossa formatura! 🎉</h2>
+          <p>Comemore muito — você conquistou esse momento! 🥳</p>
+          <p className="frase">
+            Depois da formatura, vou terminar minhas práticas da autoescola, viajar e aproveitar as férias antes de ingressar na faculdade.
+          </p>
         </div>
       )}
     </div>
