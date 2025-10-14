@@ -16,11 +16,6 @@ body {
   align-items: center;
 }
 
-h1 {
-  font-size: 2rem;
-  margin-bottom: 2rem;
-}
-
 .contador {
   display: flex;
   gap: 1.5rem;
@@ -51,6 +46,24 @@ h1 {
   border-radius: 12px;
   animation: aparecer 1s ease-in-out;
 }
+
+.frase {
+  font-size: 1rem;
+  margin-top: -4px;
+  max-width: 600px;
+  line-height: 1.5;
+  opacity: 0.9;
+}
+
+.nome {
+  font-size: 1rem;
+  max-width: 600px;
+  line-height: 1.5;
+  opacity: 0.9;
+  margin-top: -10px; 
+  margin-bottom: 40px; 
+}
+
 
 @keyframes aparecer {
   from {
