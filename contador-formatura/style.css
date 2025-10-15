@@ -1,25 +1,27 @@
 body {
   margin: 0;
   font-family: "Poppins", sans-serif;
-  background: linear-gradient(135deg, #3152ad, #292686);
+  background: linear-gradient(155deg, #3152ad, #1c197c);
   color: white;
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 100vh;
   text-align: center;
+  min-height: 100vh;
 }
 
 .container {
   display: flex;
   flex-direction: column;
   align-items: center;
+  overflow-y: auto;
 }
 
 .contador {
   display: flex;
   gap: 1.5rem;
   margin-bottom: 2rem;
+  flex-wrap: wrap;
 }
 
 .bloco {
@@ -50,9 +52,12 @@ body {
 .frase {
   font-size: 1rem;
   margin-top: -4px;
+  margin-bottom: -4px;
   max-width: 600px;
   line-height: 1.5;
   opacity: 0.9;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .nome {
@@ -67,24 +72,24 @@ body {
 .galeria {
   display: flex;
   justify-content: center;
-  gap: 20px; /* espaço entre as imagens */
+  gap: 20px; 
   margin-top: 40px;
-  flex-wrap: wrap; /* quebra linha se a tela for menor */
+  flex-wrap: wrap; 
+  
 }
 
 .galeria img {
-  width: 200px; /* ajuste para manter proporção 3:4 */
-  height: 260px;
+  width: 200px; 
+  height: 250px;
   object-fit: cover;
   border-radius: 15px;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
-  transition: transform 0.3s ease;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+
 }
 
 .galeria img:hover {
-  transform: scale(1.05);
+ transform: translateY(-4px); 
 }
-
 
 
 @keyframes aparecer {
@@ -95,5 +100,61 @@ body {
   to {
     opacity: 1;
     transform: scale(1);
+  }
+}
+
+@media (max-width: 768px) {
+  .titulo {
+    font-size: 1.6rem;
+  }
+
+  .nome {
+    font-size: 1rem;
+  }
+
+  .contador {
+    gap: 10px;
+  }
+
+  .caixa {
+    width: 90px;
+    padding: 15px;
+  }
+
+  .numero {
+    font-size: 1.6rem;
+  }
+
+  .legenda {
+    font-size: 0.9rem;
+  }
+
+  .frase {
+    font-size: 1rem;
+    padding: 0 10px;
+  }
+
+  .galeria img {
+    width: 140px;
+    height: 190px;
+  }
+}
+
+@media (max-width: 480px) {
+  .titulo {
+    font-size: 1.4rem;
+  }
+
+  .caixa {
+    width: 80px;
+  }
+
+  .numero {
+    font-size: 1.4rem;
+  }
+
+  .galeria img {
+    width: 120px;
+    height: 160px;
   }
 }
